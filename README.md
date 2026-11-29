@@ -103,6 +103,7 @@ Current trends on TrendTemplate, each with a page that answers the usual questio
 
 | Trend | Length | People | Guides |
 |---|---|---|---|
+| [Touch My Body AI](https://trendtemplate.com/touch-my-body-ai) (Touch My Body dance trend, Touch My Body rooftop dance, Mariah Carey Touch My Body dance) | 7 s / 15 s | 1–2 | [Song](https://trendtemplate.com/touch-my-body-ai/song) · [Where it started](https://trendtemplate.com/touch-my-body-ai/trend) · [How to](https://trendtemplate.com/touch-my-body-ai/how-to) |
 | [Drunk Santa AI](https://trendtemplate.com/drunk-santa-ai) (Drunk Santa meme, Drunk Santa trash can trend, Ebrio junto a Santa) | 7 s / 10 s | 1 | [Where it started](https://trendtemplate.com/drunk-santa-ai/trend) · [How to](https://trendtemplate.com/drunk-santa-ai/how-to) |
 | [Waiting On My Fries](https://trendtemplate.com/waiting-on-my-fries-ai) (Still Waiting On My Fries, He's Hitting That, taco shop fries skit) | 10 s / 23 s | 1–2 | [Where it started](https://trendtemplate.com/waiting-on-my-fries-ai/trend) · [How to](https://trendtemplate.com/waiting-on-my-fries-ai/how-to) |
 | [Vlogmas Intro](https://trendtemplate.com/vlogmas-intro-ai) (cartoon Vlogmas intro, Welcome to Vlogmas intro, hand-drawn Vlogmas intro) | 7 s / 11 s | 1 | [Where it started](https://trendtemplate.com/vlogmas-intro-ai/trend) · [How to](https://trendtemplate.com/vlogmas-intro-ai/how-to) |
