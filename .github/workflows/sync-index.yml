@@ -1,0 +1,26 @@
+# 每天从 trendtemplate.com 的公开模板接口重新生成 README 里的梗索引（scripts/sync-index.mjs），有变化才提交。
+# 为什么：手动加行会漏（2026-12-01 查出漏了 22 个），每天自动补上新梗，也让仓库保持有更新。
+name: Sync trend index
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/sync-index.mjs
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "no change"; exit 0; fi
+          git config user.name "trend-index-bot"
+          git config user.email "trend-index-bot@users.noreply.github.com"
+          git commit -am "docs: sync trend index from trendtemplate.com"
+          git push
