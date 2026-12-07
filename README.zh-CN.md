@@ -104,6 +104,7 @@ TrendTemplate 上现有的热梗，每个都有一页回答常见问题（是什
 <!-- trend-index:start -->
 | 热梗 | 时长 | 人数 | 攻略 |
 |---|---|---|---|
+| [Supermodel SZA Overlay AI Video Generator](https://trendtemplate.com/zh/supermodel-sza-overlay-ai) | 7 秒 / 15 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/supermodel-sza-overlay-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/supermodel-sza-overlay-ai/trend) · [是什么歌](https://trendtemplate.com/zh/supermodel-sza-overlay-ai/song) |
 | [Goodbye 2026 Welcome 2027 AI Video Generator](https://trendtemplate.com/zh/goodbye-2026-welcome-2027-ai) | 9 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/goodbye-2026-welcome-2027-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/goodbye-2026-welcome-2027-ai/trend) |
 | [Goodbye 2026 Hello 2027 AI Video Generator](https://trendtemplate.com/zh/goodbye-2026-hello-2027-ai) | 9 秒 | 1 人 | — |
 | [One Day I'll Just Be a Memory AI Video Generator](https://trendtemplate.com/zh/one-day-i-will-be-just-a-memory-ai) | 9 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/one-day-i-will-be-just-a-memory-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/one-day-i-will-be-just-a-memory-ai/trend) · [是什么歌](https://trendtemplate.com/zh/one-day-i-will-be-just-a-memory-ai/song) |
