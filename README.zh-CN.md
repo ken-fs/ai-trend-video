@@ -104,6 +104,7 @@ TrendTemplate 上现有的热梗，每个都有一页回答常见问题（是什
 <!-- trend-index:start -->
 | 热梗 | 时长 | 人数 | 攻略 |
 |---|---|---|---|
+| [Voy a Llevarte Pa PR AI Video Generator](https://trendtemplate.com/zh/voy-a-llevarte-pa-pr-ai) | 10 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/voy-a-llevarte-pa-pr-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/voy-a-llevarte-pa-pr-ai/trend) · [是什么歌](https://trendtemplate.com/zh/voy-a-llevarte-pa-pr-ai/song) |
 | [What Does the Fox Say Hair Flip AI Video Generator](https://trendtemplate.com/zh/what-does-the-fox-say-hair-flip-ai) | 10 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/what-does-the-fox-say-hair-flip-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/what-does-the-fox-say-hair-flip-ai/trend) · [是什么歌](https://trendtemplate.com/zh/what-does-the-fox-say-hair-flip-ai/song) |
 | [Ghost Call of Duty AI Video Generator](https://trendtemplate.com/zh/ghost-call-of-duty-ai) | 15 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/ghost-call-of-duty-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/ghost-call-of-duty-ai/trend) · [是什么歌](https://trendtemplate.com/zh/ghost-call-of-duty-ai/song) |
 | [Keep the Change Pizza Delivery AI Video Generator](https://trendtemplate.com/zh/keep-the-change-pizza-delivery-ai) | 15 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/keep-the-change-pizza-delivery-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/keep-the-change-pizza-delivery-ai/trend) · [是什么歌](https://trendtemplate.com/zh/keep-the-change-pizza-delivery-ai/song) |
@@ -193,7 +194,7 @@ TrendTemplate 上现有的热梗，每个都有一页回答常见问题（是什
 | [Smalltown Boy AI Cat Dance Generator](https://trendtemplate.com/zh/smalltown-boy-ai) | 20 秒 | 1–2 人，可用宠物 | [怎么做](https://trendtemplate.com/zh/smalltown-boy-ai/how-to) |
 | [Ozil Goal AI Video Generator](https://trendtemplate.com/zh/ozil-goal-ai) | 10 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/ozil-goal-ai/how-to) |
 | [Oh You Can Make It Cap AI](https://trendtemplate.com/zh/make-it-cap-ai) | 6 秒 / 12 秒 | 1–2 人，可用宠物 | [来历和时间线](https://trendtemplate.com/zh/make-it-cap-ai/trend) · [怎么做](https://trendtemplate.com/zh/make-it-cap-ai/how-to) |
-| [Outstanding Tiny Desk AI Video Generator](https://trendtemplate.com/zh/tiny-desk-concert-ai) | 6 秒 / 19 秒 | 1–3 人，可用宠物 | [Tiny Desk AI Band: Put 1–3 Friends in the Outstanding Set](https://trendtemplate.com/zh/tiny-desk-concert-ai/band) · [来历和时间线](https://trendtemplate.com/zh/tiny-desk-concert-ai/trend) · [怎么做](https://trendtemplate.com/zh/tiny-desk-concert-ai/how-to) |
+| [Tiny Desk AI Video Generator](https://trendtemplate.com/zh/tiny-desk-concert-ai) | 6 秒 / 19 秒 | 1–3 人，可用宠物 | [Tiny Desk AI Band: Put 1–3 Friends in the Outstanding Set](https://trendtemplate.com/zh/tiny-desk-concert-ai/band) · [来历和时间线](https://trendtemplate.com/zh/tiny-desk-concert-ai/trend) · [怎么做](https://trendtemplate.com/zh/tiny-desk-concert-ai/how-to) |
 | [Dime Dime Baby AI](https://trendtemplate.com/zh/dime-dime-baby-ai) | 7 秒 | 1–2 人，可用宠物 | [来历和时间线](https://trendtemplate.com/zh/dime-dime-baby-ai/trend) · [怎么做](https://trendtemplate.com/zh/dime-dime-baby-ai/how-to) |
 | [Bulin 47 AI](https://trendtemplate.com/zh/bulin-47-ai) | 5 秒 / 30 秒 | 1 人 | [来历和时间线](https://trendtemplate.com/zh/bulin-47-ai/trend) · [怎么做](https://trendtemplate.com/zh/bulin-47-ai/how-to) |
 <!-- trend-index:end -->
