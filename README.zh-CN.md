@@ -104,6 +104,8 @@ TrendTemplate 上现有的热梗，每个都有一页回答常见问题（是什
 <!-- trend-index:start -->
 | 热梗 | 时长 | 人数 | 攻略 |
 |---|---|---|---|
+| [Under Arrest Dance AI Video Generator](https://trendtemplate.com/zh/under-arrest-dance-ai) | 10 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/under-arrest-dance-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/under-arrest-dance-ai/trend) · [是什么歌](https://trendtemplate.com/zh/under-arrest-dance-ai/song) |
+| [Police Chase AI Video Generator](https://trendtemplate.com/zh/police-chase-ai) | 10 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/police-chase-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/police-chase-ai/trend) · [是什么歌](https://trendtemplate.com/zh/police-chase-ai/song) |
 | [Don Moretti Mafia Boss Dance AI Video Generator](https://trendtemplate.com/zh/don-moretti-mafia-boss-dance-ai) | 10 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/don-moretti-mafia-boss-dance-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/don-moretti-mafia-boss-dance-ai/trend) · [是什么歌](https://trendtemplate.com/zh/don-moretti-mafia-boss-dance-ai/song) |
 | [Voy a Llevarte Pa PR AI Video Generator](https://trendtemplate.com/zh/voy-a-llevarte-pa-pr-ai) | 10 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/voy-a-llevarte-pa-pr-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/voy-a-llevarte-pa-pr-ai/trend) · [是什么歌](https://trendtemplate.com/zh/voy-a-llevarte-pa-pr-ai/song) |
 | [What Does the Fox Say Hair Flip AI Video Generator](https://trendtemplate.com/zh/what-does-the-fox-say-hair-flip-ai) | 10 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/what-does-the-fox-say-hair-flip-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/what-does-the-fox-say-hair-flip-ai/trend) · [是什么歌](https://trendtemplate.com/zh/what-does-the-fox-say-hair-flip-ai/song) |
