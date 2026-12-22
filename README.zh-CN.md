@@ -104,6 +104,7 @@ TrendTemplate 上现有的热梗，每个都有一页回答常见问题（是什
 <!-- trend-index:start -->
 | 热梗 | 时长 | 人数 | 攻略 |
 |---|---|---|---|
+| [Can I Ride Dance AI Video Generator](https://trendtemplate.com/zh/can-i-ride-dance-ai) | 10 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/can-i-ride-dance-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/can-i-ride-dance-ai/trend) · [Origin of the Can I Ride Dance Challenge](https://trendtemplate.com/zh/can-i-ride-dance-ai/origin) |
 | [Angel Bite Dance AI Video Generator](https://trendtemplate.com/zh/angel-bite-dance-ai) | 10 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/angel-bite-dance-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/angel-bite-dance-ai/trend) · [Origin of the Angel Bite Dance Challenge](https://trendtemplate.com/zh/angel-bite-dance-ai/origin) |
 | [Happy New Year 2027 AI Video Generator (Mountain Summit)](https://trendtemplate.com/zh/happy-new-year-2027-ai) | 10 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/happy-new-year-2027-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/happy-new-year-2027-ai/trend) · [Origin of the Giant 2027 Mountain AI Trend](https://trendtemplate.com/zh/happy-new-year-2027-ai/origin) |
 | [To Me, My X-Men AI Video Generator](https://trendtemplate.com/zh/to-me-my-x-men-ai) | 12 秒 | 1 人 | [怎么做](https://trendtemplate.com/zh/to-me-my-x-men-ai/how-to) · [来历和时间线](https://trendtemplate.com/zh/to-me-my-x-men-ai/trend) · [To Me, My X-Men Meme Origin Explained](https://trendtemplate.com/zh/to-me-my-x-men-ai/origin) |
